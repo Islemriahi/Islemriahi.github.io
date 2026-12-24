@@ -1,0 +1,95 @@
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background-color: #f3f7fc;
+}
+
+/* Barre de navigation */
+.navbar {
+  border-bottom: 1px solid #dbeafe;
+}
+
+.navbar a:hover {
+  color: #1e3a8a;
+}
+
+/* Conteneur principal (CV et Menu) */
+.container {
+  max-width: 960px;
+}
+
+/* Boîtes et en-têtes */
+.box {
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(30, 58, 138, 0.08);
+}
+
+header.box {
+  border-top: 6px solid #1e3a8a;
+  border-bottom: 4px solid #facc15;
+}
+
+h1, h2, h3 {
+  color: #1e3a8a;
+}
+
+/* Cartes des plats (page menu) */
+.card {
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card:hover {
+  border-color: #0284c7;
+  box-shadow: 0 8px 18px rgba(30, 58, 138, 0.12);
+}
+
+.card img {
+  object-fit: cover;
+}
+
+/* Tags et boutons */
+.tag {
+  background-color: #e0f2fe;
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+.tag.is-warning {
+  background-color: #fef9c3;
+  border: 1px solid #facc15;
+  color: #1e3a8a;
+}
+
+.button.is-link {
+  background-color: #1e3a8a;
+}
+
+.button.is-link:hover {
+  background-color: #0284c7;
+}
+
+/* Pied de page */
+footer {
+  padding-top: 16px;
+  border-top: 1px solid #cbd5e1;
+}
+
+/* Responsive mobile */
+@media screen and (max-width: 768px) {
+  .box {
+    padding: 16px;
+  }
+
+  .card {
+    margin-bottom: 16px;
+  }
+}
